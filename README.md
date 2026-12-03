@@ -1,6 +1,3 @@
-# Courier-Logistic-Tracking-System
-Java Spring Boot-based Courier Logistics Tracking System with REST APIs, Hibernate, JPA entity relationships, and MySQL.
-
 # 🚚 Courier Logistic Tracking System
 
 A backend application developed using **Java, Spring Boot, Spring Data JPA, Hibernate, and MySQL** to manage courier shipments and track their delivery status.
@@ -24,6 +21,7 @@ A backend application developed using **Java, Spring Boot, Spring Data JPA, Hibe
 - Spring Data JPA
 - Hibernate
 - MySQL
+- Maven
 - Postman
 
 ## 🔗 Entity Relationships
@@ -35,15 +33,15 @@ A backend application developed using **Java, Spring Boot, Spring Data JPA, Hibe
 - Many-to-One: Shipment and Warehouse
 - Many-to-One: Tracking History and Shipment
 
-## 📦 Shipment Status
+## 📦 Shipment Status Workflow
 
 `ORDER_RECEIVED` → `PICKED_UP` → `SHIPPED` → `ARRIVED_AT_WAREHOUSE` → `DESPATCH` → `OUT_FOR_DELIVERY` → `DELIVERED`
 
-Additional status: `CANCELLED`
+**Additional Status:** `CANCELLED`
 
 ## ⚙️ How to Run
 
-1. Clone this repository:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/anishmohanty03/Courier-Logistic-Tracking-System.git
@@ -51,7 +49,7 @@ Additional status: `CANCELLED`
 
 2. Import the project into Eclipse or IntelliJ IDEA.
 3. Create a MySQL database.
-4. Configure database credentials in `application.properties`.
+4. Configure your database credentials in `application.properties`.
 5. Run the Spring Boot application.
 6. Test the REST APIs using Postman.
 
