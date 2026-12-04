@@ -1,0 +1,6 @@
+package jsp.springboot.enums;
+
+public enum TrackingHistoryStatus {
+	ORDER_RECEIVED,PICKED_UP,SHIPPED,DESPATCH,ARRIVED_AT_WAREHOUSE,OUT_FOR_DELIVERY,DELIVERED,CANCELLED
+
+}

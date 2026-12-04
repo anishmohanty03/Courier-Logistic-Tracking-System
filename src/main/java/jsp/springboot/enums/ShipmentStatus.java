@@ -1,0 +1,6 @@
+package jsp.springboot.enums;
+
+public enum ShipmentStatus {
+	ORDER_RECEIVED,PICKED_UP,SHIPPED,ARRIVED_AT_WAREHOUSE,DESPATCH,OUT_FOR_DELIVERY,DELIVERED,CANCELLED
+
+}
